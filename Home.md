@@ -1,7 +1,7 @@
 ## AI Web Hunter
 
 Capstone project by CJ Batista and Connor Clune.
-Champlain College, Cybersecurity.
+Champlain College, Cybersecurity and Digital Forensics
 
 **Topic:** pentesting and identifying vulnerabilities in vibe coded websites.
 
