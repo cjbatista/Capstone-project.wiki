@@ -1,13 +1,14 @@
 **From 9/28/26**
 * Done: found and checked sources for the proposal ([research sources](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/research-sources.md))
-* Done: compared free AI tools and shortlisted Lovable and Dyad ([AI tool options](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/ai-tool-options.md))
+* Done: compared free AI tools and shortlisted Lovable and Claude Code, with Dyad as backup ([AI tool options](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/ai-tool-options.md))
 * Done: put the Phase 1 plan and scope doc in the repo ([PR #76](https://github.com/cjbatista/Capstone-project/pull/76))
 * Done: professor meeting marked complete, closed #52
+* Done: added 3 sources from the Champlain library and OWASP's Top 10:2025 vibe coding entry to the research sources
 
 **For next meeting**
 * Connor: review [PR #76](https://github.com/cjbatista/Capstone-project/pull/76), mainly the proposal draft and the tool shortlist
 * Settle the 4 open questions at the bottom of the [proposal draft](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/proposal-draft.md): term vs year, DVWA vs Juice Shop, OWASP and CVSS versions, AI tool
-* Both try Lovable and Dyad with the same prompt, then write the pick into Phase 1 section 2.4 ([#53](https://github.com/cjbatista/Capstone-project/issues/53))
+* Both try Lovable and Claude Code with the same prompt, then write the pick into Phase 1 section 2.4 ([#53](https://github.com/cjbatista/Capstone-project/issues/53))
 * Reply to 3 other project posts (still open from 9/3/26)
 
 **For 9/3/26** (done)
