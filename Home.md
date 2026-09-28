@@ -33,5 +33,8 @@ Until [PR #76](https://github.com/cjbatista/Capstone-project/pull/76) merges, th
 * [Research sources](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/research-sources.md) : checked sources in MLA 9
 * [Proposal (revised draft)](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/proposal-draft.md) : proposal with suggested edits and open questions
 
+### Google Docs
+* [Clune&Batista - AI Web Hunter Proposal draft](https://docs.google.com/document/d/1-o6OLZAwB9Uwi4ev_z1EKLG-kI7cDZJmoGmVbBAHJEs/edit?usp=sharing) : our original proposal. Suggested edits are in the revised draft above.
+
 Task tracking lives in the repo [Issues](../../issues), grouped into five
 phases from research through the final presentation.
