@@ -11,6 +11,13 @@
 * Both try Lovable and Claude Code with the same prompt, then write the pick into Phase 1 section 2.4 ([#53](https://github.com/cjbatista/Capstone-project/issues/53))
 * Reply to 3 other project posts (still open from 9/3/26)
 
+**For CR3 (literature research)** ([CR3 page](CR3-Literature-Research))
+* Split the recommended 10 sources between us
+* Each write 2 to 3 sentence annotations, in our own words
+* Write the Background (about half a page) and the Literature Review (about 1 page)
+* References in APA, not MLA. Check each one with the Canvas APA generator
+* Request Heidaripour et al. through interlibrary loan
+
 **For 9/3/26** (done)
 * Met up and talked through the project scope in more detail
 * Wrote out the project topic selection and posted it for peer review

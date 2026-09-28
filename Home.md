@@ -14,6 +14,7 @@ we document the findings and harden it.
 * [To-do List](To‐do-List) : what we are working on next
 * [Meeting Log](Meeting-Log) : record of each meeting
 * [Possible Capstone Ideas](Possible-Capstone-Ideas) : ideas we considered
+* [CR3 Literature Research](CR3-Literature-Research) : starter for the CR3 literature research assignment
 
 ### Status
 | | |
@@ -21,6 +22,7 @@ we document the findings and harden it.
 | Topic selection | Posted 9/3/26 |
 | Professor approval of new direction | Done ([#52](https://github.com/cjbatista/Capstone-project/issues/52)) |
 | One page proposal | Revised draft in review ([PR #76](https://github.com/cjbatista/Capstone-project/pull/76)) |
+| Literature research (CR3) | Starter ready, writing next ([CR3 page](CR3-Literature-Research)) |
 | AI tool | Shortlist done, trial next ([#53](https://github.com/cjbatista/Capstone-project/issues/53)) |
 | Peer replies (3 needed) | Not started |
 
@@ -35,6 +37,7 @@ Until [PR #76](https://github.com/cjbatista/Capstone-project/pull/76) merges, th
 
 ### Google Docs
 * [Clune&Batista - AI Web Hunter Proposal draft](https://docs.google.com/document/d/1-o6OLZAwB9Uwi4ev_z1EKLG-kI7cDZJmoGmVbBAHJEs/edit?usp=sharing) : our original proposal. Suggested edits are in the revised draft above.
+* [CR3 Literature Research Starter](https://docs.google.com/document/d/1g_pvAcs914J5QbR_GB8lQkoaEMM_cgThKDXJ1J89FiQ/edit) : CJ's copy (ask CJ for access). Same content as the [CR3 page](CR3-Literature-Research).
 
 Task tracking lives in the repo [Issues](../../issues), grouped into five
 phases from research through the final presentation.
