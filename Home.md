@@ -19,8 +19,19 @@ we document the findings and harden it.
 | | |
 |---|---|
 | Topic selection | Posted 9/3/26 |
-| One page proposal | Next up |
+| Professor approval of new direction | Done ([#52](https://github.com/cjbatista/Capstone-project/issues/52)) |
+| One page proposal | Revised draft in review ([PR #76](https://github.com/cjbatista/Capstone-project/pull/76)) |
+| AI tool | Shortlist done, trial next ([#53](https://github.com/cjbatista/Capstone-project/issues/53)) |
 | Peer replies (3 needed) | Not started |
+
+### Project docs
+Until [PR #76](https://github.com/cjbatista/Capstone-project/pull/76) merges, these live on the `docs/phase-1-research` branch.
+
+* [Scope](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/scope.md) : description, success criteria, who does what, timeline
+* [Phase 1: Research and Planning](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/phase-1-research-and-planning.md) : scope, boundaries, tool options, benchmark questions, features, test method
+* [AI tool options](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/ai-tool-options.md) : free AI builders compared, ups and downs
+* [Research sources](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/research-sources.md) : checked sources in MLA 9
+* [Proposal (revised draft)](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/proposal-draft.md) : proposal with suggested edits and open questions
 
 Task tracking lives in the repo [Issues](../../issues), grouped into five
 phases from research through the final presentation.
