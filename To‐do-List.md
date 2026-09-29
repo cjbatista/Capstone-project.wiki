@@ -15,7 +15,7 @@
 * Reword the draft in our own words and move it into our Google Doc
 * Fill in the Alienware RAM and CPU in Feasibility (from the spec doc)
 * Send the draft to the professor by Thu 10/1. Final due Sun 10/4.
-* Fix the Phase 1 doc (term to one academic year) and the scope doc (DVWA is for practice)
+* Done: fixed the Phase 1 doc (one academic year) and the scope doc (DVWA is for practice)
 
 **For CR3 (literature research)** ([CR3 page](CR3-Literature-Research))
 * Split the recommended 10 sources between us
