@@ -11,6 +11,12 @@
 * Both try Lovable and Claude Code with the same prompt, then write the pick into Phase 1 section 2.4 ([#53](https://github.com/cjbatista/Capstone-project/issues/53))
 * Reply to 3 other project posts (still open from 9/3/26)
 
+**For the proposal and Background (professor feedback, 9/29)** ([draft](Proposal-and-Background-Draft))
+* Reword the draft in our own words and move it into our Google Doc
+* Fill in the Alienware RAM and CPU in Feasibility (from the spec doc)
+* Send the draft to the professor by Thu 10/1. Final due Sun 10/4.
+* Fix the Phase 1 doc (term to one academic year) and the scope doc (DVWA is for practice)
+
 **For CR3 (literature research)** ([CR3 page](CR3-Literature-Research))
 * Split the recommended 10 sources between us
 * Each write 2 to 3 sentence annotations, in our own words
