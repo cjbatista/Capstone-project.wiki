@@ -14,6 +14,7 @@ This draft is built from the professor's feedback and our 9/29 decisions. Rewrit
 | Lab | Site VM and Kali VM on the isolated lab network (vmbr1) |
 | Timeline | One academic year |
 | Impact questions | Ethical and social |
+| Standards | OWASP Top 10:2025 for test categories, CVSS v4.0 for scoring |
 
 ---
 
@@ -34,7 +35,7 @@ AI website builders make it easy for anyone to publish a working site, even with
 ## Objectives of Work
 
 1. **Build.** Use an AI tool (most likely Claude Code) to build a small website with user accounts, a login, and a page that saves and shows user posts. Fill it with fake data and host it on our own server.
-2. **Test.** Run a penetration test on the site, focused on three areas that research on AI-built sites finds most often [6]: broken access control, exposed API keys and secrets, and weak login and session handling. Document each finding with evidence.
+2. **Test.** Run a penetration test on the site, focused on three areas that research on AI-built sites finds most often [6]: broken access control, exposed API keys and secrets, and weak login and session handling. Document each finding with evidence and score it with CVSS v4.0.
 3. **Secure.** Fix the most serious findings, re-test to confirm the fixes work, and write a short security checklist for people who build sites with AI.
 
 ## Scope and Limitations

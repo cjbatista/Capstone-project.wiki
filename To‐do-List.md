@@ -7,7 +7,7 @@
 
 **For next meeting**
 * Connor: review [PR #76](https://github.com/cjbatista/Capstone-project/pull/76), mainly the proposal draft and the tool shortlist
-* Settle the 4 open questions at the bottom of the [proposal draft](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/proposal-draft.md): term vs year, DVWA vs Juice Shop, OWASP and CVSS versions, AI tool
+* Done: settled the 4 open questions: one academic year, DVWA as a practice target, OWASP Top 10:2025 and CVSS v4.0, and Claude Code as the likely tool
 * Both try Lovable and Claude Code with the same prompt, then write the pick into Phase 1 section 2.4 ([#53](https://github.com/cjbatista/Capstone-project/issues/53))
 * Reply to 3 other project posts (still open from 9/3/26)
 
