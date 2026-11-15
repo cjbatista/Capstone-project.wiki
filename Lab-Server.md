@@ -29,7 +29,7 @@ flowchart LR
 
 Only the MacBook touches the internet, over Wi-Fi. The cable carries nothing but Mac to server traffic.
 
-### What we did
+### What we did ([#79](https://github.com/cjbatista/Capstone-project/issues/79))
 1. Got the R740.
 2. Connected it to power and brought it online.
 3. Did the initial physical setup.
@@ -60,5 +60,8 @@ Keep Internet Sharing off on the MacBook. It is the one setting that would give 
 * Where the ports were disabled and the setting we changed
 * iDRAC: keep it or not, its login, a fixed address
 * Date we got the R740, and why we scrapped the Alienware
+* Which device is the secondary device that manages the R740 and runs the attacks ([#81](https://github.com/cjbatista/Capstone-project/issues/81))
+
+Tracked in [#80](https://github.com/cjbatista/Capstone-project/issues/80).
 
 Passwords go in a password manager, never on this wiki or in the repo.

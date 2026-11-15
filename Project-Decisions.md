@@ -2,11 +2,19 @@
 
 This page records the decisions CJ and Connor have agreed on for the AI Web Hunter project, along with the reasoning behind each one. The project direction was reviewed with faculty advisor Dr. Mariam Khader on 2026-10-22.
 
-*Last updated: 2026-10-22*
+*Last updated: 2026-11-15*
 
 ## Application Under Test
 
 The application is a small business website with user registration, a login system, a customer database, test payment handling, and transport encryption. The reasoning is that a small business owner commissioning a site would describe the features they want without stating any security requirements, because they would not know to do so. The application generated from this kind of prompt represents the realistic output a non-expert user would receive and deploy, and it is this output whose security the project evaluates.
+
+## AI Tool
+
+The application is generated with Claude Code, Anthropic's command-line coding tool, as stated in our Introduction and Methodology papers ([#53](https://github.com/cjbatista/Capstone-project/issues/53)). The exact model, programming language, and framework are fixed and recorded before the build begins.
+
+## Attack Device
+
+The project uses two devices: the Dell PowerEdge R740, and a secondary device that manages it and is also the device the attacks come from, as stated in our Methodology paper. Which device that is has not been recorded yet ([#81](https://github.com/cjbatista/Capstone-project/issues/81)).
 
 ## Number of Builds
 

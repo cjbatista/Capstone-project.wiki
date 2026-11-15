@@ -2,7 +2,8 @@
 
 **Build a website with AI. Host it ourselves. Then hack it.**
 
-![Phase](https://img.shields.io/badge/phase-1%20Research%20%26%20Planning-blue)
+![Phase](https://img.shields.io/badge/phase-1%20Environment%20Setup-blue)
+![AI tool](https://img.shields.io/badge/AI%20tool-Claude%20Code-8A2BE2)
 ![Lab](https://img.shields.io/badge/lab-R740%20online-brightgreen)
 ![Proxmox](https://img.shields.io/badge/Proxmox%20VE-9.2.2-orange)
 ![Network](https://img.shields.io/badge/network-offline-lightgrey)
@@ -15,7 +16,7 @@ Capstone project by **CJ Batista** and **Connor Clune** · Champlain College, Cy
 
 More and more websites are built by people with no security background, using AI tools that write the code for them. We want to know **what that code leaves behind**.
 
-So we use an AI service to build a website, deploy it on our own **Dell PowerEdge R740** lab server running Proxmox, and attack it: vulnerability scans plus a hands-on penetration test. Then we document what we found and harden it.
+So we use Claude Code to build a website from one plain-language prompt, deploy it on our own **Dell PowerEdge R740** lab server running Proxmox, and attack it: vulnerability scans plus a hands-on penetration test. Then we document what we found and harden it.
 
 ```mermaid
 flowchart LR
@@ -31,16 +32,17 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    P1["1. Research and Planning<br/>in progress"]:::active --> P2["2. Build the Website<br/>not started"]:::todo
-    P2 --> P3["3. Deploy on the R740<br/>lab server ready"]:::partial
-    P3 --> P4["4. Pentest<br/>not started"]:::todo
-    P4 --> P5["5. Document and Present<br/>not started"]:::todo
+    P0["Planning<br/>mostly done"]:::partial --> P1["1. Environment Setup<br/>in progress"]:::active
+    P1 --> P2["2. Site Generation<br/>and Deployment<br/>hypervisor installed"]:::todo
+    P2 --> P3["3. Site Reconnaissance<br/>not started"]:::todo
+    P3 --> P4["4. Attack and<br/>Vulnerability Analysis<br/>not started"]:::todo
+    P4 --> P5["5. Presentation<br/>of Findings<br/>not started"]:::todo
     classDef active fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#111
     classDef partial fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#111
     classDef todo fill:#f3f4f6,stroke:#9ca3af,color:#111
 ```
 
-The five phases match the [milestones](https://github.com/cjbatista/Capstone-project/milestones) in the repo.
+The five phases come from our Methodology paper and match the [milestones](https://github.com/cjbatista/Capstone-project/milestones) in the repo.
 
 **Latest (11/14/26):** the R740 is up, Proxmox VE 9.2.2 is installed, and we can log in from the MacBook over a direct cable with no internet on the server. See [Lab Server](Lab-Server).
 
@@ -48,7 +50,8 @@ The five phases match the [milestones](https://github.com/cjbatista/Capstone-pro
 |---|---|
 | Lab server | R740 running Proxmox VE 9.2.2, reachable offline from the MacBook (11/14/26) |
 | Professor approval of new direction | Done ([#52](https://github.com/cjbatista/Capstone-project/issues/52)) |
-| AI tool | Shortlist done, trial next ([#53](https://github.com/cjbatista/Capstone-project/issues/53)) |
+| AI tool | Claude Code, one plain-language small business prompt ([#53](https://github.com/cjbatista/Capstone-project/issues/53)) |
+| Attack device | The secondary device that manages the R740. Which one is still to be recorded ([#81](https://github.com/cjbatista/Capstone-project/issues/81)) |
 
 <details>
 <summary><b>Coursework status</b> (last updated 9/29/26)</summary>

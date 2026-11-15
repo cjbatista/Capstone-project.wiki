@@ -8,10 +8,10 @@ This page records the research methodology for the AI Web Hunter project. The pr
 
 ```mermaid
 flowchart LR
-    S[1. Environment Setup] --> G[2. Generation]
-    G --> A[3. Attack]
-    A --> N[4. Analysis]
-    N --> P[5. Presentation]
+    S[1. Environment Setup] --> G[2. Site Generation<br/>and Deployment]
+    G --> R[3. Site Reconnaissance]
+    R --> A[4. Attack and<br/>Vulnerability Analysis]
+    A --> P[5. Presentation<br/>of Findings]
     A -. reset from snapshot<br/>between tests .-> A
 ```
 
@@ -28,32 +28,40 @@ The methodology is anchored to established references so that the work is consis
 
 ## Phases
 
-The methodology runs in five phases, all conducted within the isolated laboratory. Because the laboratory is built on virtual machines with snapshot support, every test is treated as a repeatable experiment: the target is reset to a known clean state from a snapshot, a single attack is run, the output is observed and recorded, and the target is restored before the next test. This isolates the effect of each test and allows results to be reproduced.
+The methodology runs in the five phases set out in our Methodology paper, all conducted within the isolated laboratory. Because the laboratory is built on virtual machines with snapshot support, every test is treated as a repeatable experiment: the target is reset to a known clean state from a snapshot, a single attack is run, the output is observed and recorded, and the target is restored before the next test. This isolates the effect of each test and allows results to be reproduced.
 
 ### Phase 1: Environment Setup
 
-The laboratory is hosted on a Dell PowerEdge R740 running Proxmox Virtual Environment 9.2.2 (see [Lab Server](Lab-Server)). The Alienware Aurora R11 from the first plan is scrapped. Two virtual machines are created on an isolated virtual bridge: the target machine, which will host the generated application, and a Kali Linux machine, which serves as the attacking platform. The bridge has no route to the home network or the public internet while testing is in progress, which keeps all attack traffic confined to the laboratory and prevents any outside system from affecting the results. The target machine is configured to support snapshots so that a clean baseline can be captured after deployment. The specifications of both virtual machines and the versions of the operating systems and the hypervisor are recorded so that the environment can be reproduced.
+Phase 1 builds the physical and network foundation. The laboratory is hosted on a Dell PowerEdge R740 (see [Lab Server](Lab-Server)). The Alienware Aurora R11 from the first plan is scrapped. The project uses two devices: the R740, and a secondary device that manages it and is also the device the attacks come from. Which device that is has not been recorded yet ([#81](https://github.com/cjbatista/Capstone-project/issues/81)). Network routing stays on an isolated segment, cut off from Champlain's infrastructure and from the internet, which keeps all attack traffic confined to the laboratory and prevents any outside system from affecting the results. The specifications of the hardware and the versions of the operating systems and the hypervisor are recorded so that the environment can be reproduced.
 
-### Phase 2: Generation
+### Phase 2: Site Generation and Deployment
 
-The application is generated from a single prompt that describes the small business website in plain, non-technical language and contains no reference to security. Full records are kept of the process, including the specific AI model and version, the exact text of every prompt, and the number of generations required to produce a working application. The application is then deployed exactly as the tool produces it. The only changes permitted are those strictly required to make it run, such as ports, configuration values, environment variables, and dependencies. No change is made to the application logic, routing, database queries, authentication, or data handling, and every change is logged. Once the application runs, a clean baseline snapshot is captured.
+A type-1 hypervisor, Proxmox Virtual Environment 9.2.2, runs on the R740 and hosts the target virtual machine, which is configured to support snapshots. The site is generated with Claude Code, Anthropic's command-line coding tool. The application is generated from a single prompt that describes the small business website in plain, non-technical language and contains no reference to security. Full records are kept of the process, including the specific AI model and version, the exact text of every prompt, and the number of generations required to produce a working application. The application is then deployed exactly as the tool produces it. The only changes permitted are those strictly required to make it run, such as ports, configuration values, environment variables, and dependencies. No change is made to the application logic, routing, database queries, authentication, or data handling, and every change is logged. Once the application runs, a clean baseline snapshot is captured. The site is expected to have the pages typical of a small business site: a landing page, registration, login, a customer account area, and a payment page. The final count is recorded once it is generated.
 
-### Phase 3: Attack
+### Phase 3: Site Reconnaissance
 
-This is the penetration test itself, divided into four stages carried out from the Kali machine over the isolated bridge.
+Phase 3 builds a complete picture of the deployed site before any attack is attempted.
 
 - **Reconnaissance:** Nmap for port and service discovery, ffuf or gobuster for content and endpoint discovery, and manual enumeration of forms, parameters, cookies, and the payment flow to map the attack surface.
+- **Service details:** Nmap also shows the versions of running services, the operating system hosting the site, and whether the site uses HTTPS or plain HTTP.
+- **Walking the site:** the site's account features (registration, login, payment information input) are used the way a threat actor would use them.
+- **Denial-of-service protection check:** the site is refreshed from the client a handful of times to see whether protection such as Apache's Mod Evasive module is in place. Flooding the site with traffic stays out of scope.
+
+Everything gathered is compiled into a documented attack map that guides Phase 4.
+
+### Phase 4: Attack and Vulnerability Analysis
+
+This is the penetration test itself, carried out from the secondary device over the isolated segment.
+
 - **Vulnerability Analysis:** OWASP ZAP as the primary intercepting proxy, supported by Nikto for server misconfiguration and testssl.sh or sslscan for transport encryption. Candidate weaknesses are recorded against the OWASP Top 10 and CWE.
 - **Exploitation:** manual SQL injection and sqlmap against the customer database; an address resolution protocol spoofing attack with bettercap or ettercap combined with Wireshark capture to test spoofing, encryption in transit, and data recovery together; manual authentication and session testing through ZAP; and payment testing with sandbox or dummy card data only.
 - **Post-Exploitation:** measuring the real impact of each confirmed vulnerability, including the extent of reachable customer and payment data and whether it is stored and transmitted securely. Offensive network forensics is performed on the captured traffic. Destructive testing is included, because the isolated and recoverable laboratory allows destructive outcomes to be demonstrated, documented, and then rolled back from snapshot.
 
-### Phase 4: Analysis
-
 Each confirmed vulnerability is scored with CVSS version 4.0, classified by root cause with CWE, and placed in its OWASP Top 10 category. The results are drawn from several distinct data sets: the catalogue of confirmed vulnerabilities, the network captures, and a comparison of what automated scanning found against what manual testing found.
 
-### Phase 5: Presentation
+### Phase 5: Presentation of Findings
 
-The results are delivered as the project report and a findings catalogue that lists every confirmed vulnerability with its score, classification, and supporting evidence.
+The results are delivered as the project report and a findings catalogue that lists every confirmed vulnerability with its score, classification, and supporting evidence. The findings and conclusions are added to our project paper, and the whole process is presented in the final presentation.
 
 ## Measurements
 

@@ -2,18 +2,18 @@
 
 ## Up next
 
-### Lab server ([Lab Server](Lab-Server))
-- [ ] Record the R740 specs (CPU, memory, disks, RAID mode) and the Proxmox install choices
-- [ ] Write down where the ports were disabled and the setting we changed
+### Phase 1: Environment Setup ([Lab Server](Lab-Server))
+- [ ] Record the R740 specs (CPU, memory, disks, RAID mode) and the Proxmox install choices ([#80](https://github.com/cjbatista/Capstone-project/issues/80))
+- [ ] Write down where the ports were disabled and the setting we changed ([#80](https://github.com/cjbatista/Capstone-project/issues/80))
+- [ ] Decide which device is the attack device, install its tools, and confirm it sits on the isolated segment ([#81](https://github.com/cjbatista/Capstone-project/issues/81))
 - [ ] Decide on iDRAC: fix the login and give it a fixed address, or leave it unplugged
-- [ ] Add an internal-only Proxmox bridge for the website VM and the Kali VM
+- [ ] Add an internal-only Proxmox bridge for the website VM
 - [ ] Plan how to copy ISOs and packages onto the offline server
 
-### Close Phase 1
-- [ ] Both try Lovable and Claude Code with the same prompt, then write the pick into Phase 1 section 2.4 ([#53](https://github.com/cjbatista/Capstone-project/issues/53))
+### Finish planning
 - [ ] Decide on Juice Shop as a comparison baseline ([#54](https://github.com/cjbatista/Capstone-project/issues/54))
 - [ ] Finalize the website's feature set ([#55](https://github.com/cjbatista/Capstone-project/issues/55))
-- [ ] Confirm the test method and set up the Kali VM with its tools ([#56](https://github.com/cjbatista/Capstone-project/issues/56))
+- [ ] Confirm the test method ([#56](https://github.com/cjbatista/Capstone-project/issues/56))
 - [ ] Commit the authorization statement for our own lab (Phase 1 section 1.4)
 
 ---
@@ -52,6 +52,7 @@ These came from earlier lists and were never marked done. Tick or delete them as
 ## Done
 
 **11/14/26 and 11/15/26**
+- [x] Matched the repo, milestones, and wiki to our Methodology paper: Claude Code as the tool ([#53](https://github.com/cjbatista/Capstone-project/issues/53) closed), the secondary device for attacks, destructive testing in scope, and the paper's five phases ([PR #83](https://github.com/cjbatista/Capstone-project/pull/83))
 - [x] Got the Dell PowerEdge R740, powered it on, and did the initial physical setup
 - [x] Installed Proxmox VE 9.2.2 (node `aiwebhuntsrv`)
 - [x] Found the server's physical network ports were disabled, enabled them

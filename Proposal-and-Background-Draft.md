@@ -1,4 +1,4 @@
-> **At a glance:** our revised proposal (Part 1) and Background chapter (Part 2), written from the professor's 9/29 feedback. This is the October draft, kept as it was. For the current lab setup see [Lab Server](Lab-Server).
+> **At a glance:** our revised proposal (Part 1) and Background chapter (Part 2), written from the professor's 9/29 feedback. This is the October draft, kept as it was. For the current lab setup see [Lab Server](Lab-Server). Since then our Methodology paper changed two things: the Alienware is replaced by the R740, and the attacks come from a secondary device that manages the server instead of a Kali VM. See [Methodology](Methodology).
 
 CJ Batista and Connor Clune. Draft for the professor by **Thu, Oct 1**. Final due **Sun, Oct 4**.
 
