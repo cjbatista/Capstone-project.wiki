@@ -5,21 +5,23 @@ Champlain College, Cybersecurity and Digital Forensics
 
 **Topic:** pentesting and identifying vulnerabilities in vibe coded websites.
 
-We are using an AI service to build a website, deploying it on an old Alienware
-lab machine running Proxmox, then attacking it to find out what AI generated
+We are using an AI service to build a website, deploying it on our Dell
+PowerEdge R740 lab server running Proxmox, then attacking it to find out what AI generated
 code leaves behind. Vulnerability scans plus a hands on penetration test, then
 we document the findings and harden it.
 
 ### Pages
 * [To-do List](To‐do-List) : what we are working on next
 * [Meeting Log](Meeting-Log) : record of each meeting
-* [Possible Capstone Ideas](Possible-Capstone-Ideas) : ideas we considered
+* [Lab Server](Lab-Server) : the R740, Proxmox, and how we connect to it
+* [Methodology](Methodology) : research method, phases, and tools
 * [CR3 Literature Research](CR3-Literature-Research) : starter for the CR3 literature research assignment
 * [Proposal and Background Draft](Proposal-and-Background-Draft) : revised proposal and Background chapter, based on the professor's 9/29 feedback
 
 ### Status
 | | |
 |---|---|
+| Lab server | R740 running Proxmox VE 9.2.2, reachable offline from the MacBook (11/14/26, [Lab Server](Lab-Server)) |
 | Topic selection | Posted 9/3/26 |
 | Professor approval of new direction | Done ([#52](https://github.com/cjbatista/Capstone-project/issues/52)) |
 | One page proposal | Revised with the professor's feedback, draft due to the professor Thu 10/1 ([draft](Proposal-and-Background-Draft)) |
@@ -29,13 +31,15 @@ we document the findings and harden it.
 | Peer replies (3 needed) | Not started |
 
 ### Project docs
-Until [PR #76](https://github.com/cjbatista/Capstone-project/pull/76) merges, these live on the `docs/phase-1-research` branch.
+All on the `main` branch.
 
-* [Scope](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/scope.md) : description, success criteria, who does what, timeline
-* [Phase 1: Research and Planning](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/phase-1-research-and-planning.md) : scope, boundaries, tool options, benchmark questions, features, test method
-* [AI tool options](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/ai-tool-options.md) : free AI builders compared, ups and downs
-* [Research sources](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/research-sources.md) : checked sources in MLA 9
-* [Proposal (revised draft)](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/proposal-draft.md) : proposal with suggested edits and open questions
+* [Lab setup](https://github.com/cjbatista/Capstone-project/blob/main/docs/lab-setup.md) : the R740, Proxmox install, network, how to connect
+* [Network troubleshooting](https://github.com/cjbatista/Capstone-project/blob/main/docs/network-troubleshooting.md) : how we found and fixed the disabled network ports
+* [Scope](https://github.com/cjbatista/Capstone-project/blob/main/docs/scope.md) : description, success criteria, who does what, timeline
+* [Phase 1: Research and Planning](https://github.com/cjbatista/Capstone-project/blob/main/docs/phase-1-research-and-planning.md) : scope, boundaries, tool options, benchmark questions, features, test method
+* [AI tool options](https://github.com/cjbatista/Capstone-project/blob/main/docs/ai-tool-options.md) : free AI builders compared, ups and downs
+* [Research sources](https://github.com/cjbatista/Capstone-project/blob/main/docs/research-sources.md) : checked sources in MLA 9
+* [Proposal (revised draft)](https://github.com/cjbatista/Capstone-project/blob/main/docs/proposal-draft.md) : proposal with suggested edits and open questions
 
 ### Google Docs
 * [Clune&Batista - AI Web Hunter Proposal draft](https://docs.google.com/document/d/1-o6OLZAwB9Uwi4ev_z1EKLG-kI7cDZJmoGmVbBAHJEs/edit?usp=sharing) : our original proposal. Suggested edits are in the revised draft above.

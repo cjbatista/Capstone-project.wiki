@@ -1,6 +1,18 @@
+**From 11/14/26 and 11/15/26** ([Lab Server](Lab-Server))
+* Done: got the Dell PowerEdge R740, powered it on, and did the initial physical setup
+* Done: installed Proxmox VE 9.2.2 (node `aiwebhuntsrv`)
+* Done: found the server's physical network ports were disabled, enabled them
+* Done: cabled NIC 4 straight to the MacBook and logged in to Proxmox with no internet on the server
+* Done: the Alienware is scrapped. Repo docs, milestone, and issues now say R740 ([PR #77](https://github.com/cjbatista/Capstone-project/pull/77), [PR #78](https://github.com/cjbatista/Capstone-project/pull/78))
+* Record the R740 specs (CPU, memory, disks, RAID mode) and the Proxmox install choices
+* Write down where the ports were disabled and the setting we changed
+* Decide on iDRAC: fix the login and give it a fixed address, or leave it unplugged
+* Add an internal-only Proxmox bridge for the website VM and the Kali VM
+* Plan how to copy ISOs and packages onto the offline server
+
 **From 9/28/26**
-* Done: found and checked sources for the proposal ([research sources](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/research-sources.md))
-* Done: compared free AI tools and shortlisted Lovable and Claude Code, with Dyad as backup ([AI tool options](https://github.com/cjbatista/Capstone-project/blob/docs/phase-1-research/docs/ai-tool-options.md))
+* Done: found and checked sources for the proposal ([research sources](https://github.com/cjbatista/Capstone-project/blob/main/docs/research-sources.md))
+* Done: compared free AI tools and shortlisted Lovable and Claude Code, with Dyad as backup ([AI tool options](https://github.com/cjbatista/Capstone-project/blob/main/docs/ai-tool-options.md))
 * Done: put the Phase 1 plan and scope doc in the repo ([PR #76](https://github.com/cjbatista/Capstone-project/pull/76))
 * Done: professor meeting marked complete, closed #52
 * Done: added 3 sources from the Champlain library and OWASP's Top 10:2025 vibe coding entry to the research sources
@@ -13,7 +25,7 @@
 
 **For the proposal and Background (professor feedback, 9/29)** ([draft](Proposal-and-Background-Draft))
 * Reword the draft in our own words and move it into our Google Doc
-* Fill in the Alienware RAM and CPU in Feasibility (from the spec doc)
+* ~~Fill in the Alienware RAM and CPU in Feasibility (from the spec doc)~~ Dropped 11/15/26: the Alienware is scrapped. Record the R740 specs instead.
 * Send the draft to the professor by Thu 10/1. Final due Sun 10/4.
 * Done: fixed the Phase 1 doc (one academic year) and the scope doc (DVWA is for practice)
 

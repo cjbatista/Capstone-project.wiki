@@ -67,7 +67,7 @@ Our project builds a site this way and then checks how safe it is.
 | AI website builder | A tool that writes a site's code from a plain-language description |
 | Vibe coding | Building software mostly by prompting an AI and accepting its code |
 | Virtual machine (VM) | A computer that runs as software inside another computer. You can make several, and reset them. |
-| Proxmox | The software on our Alienware that runs our VMs |
+| Proxmox | The software on our server that runs our VMs |
 | Penetration test | An approved, simulated attack on your own system to find weaknesses first |
 | Vulnerability | A weakness that lets someone do something they shouldn't |
 | Access control | The rules for who can see or change what |
@@ -99,6 +99,8 @@ Our project builds a site this way and then checks how safe it is.
 - **People:** two. CJ leads the build and code review. Connor leads the lab setup and testing. Both of us write.
 
 **Hardware**
+
+> **Update 11/15/26:** the Alienware below is scrapped. We now use a Dell PowerEdge R740 running Proxmox VE 9.2.2. See [Lab Server](Lab-Server). The table is kept as it was in the October draft.
 
 | Item | What we have |
 |---|---|
