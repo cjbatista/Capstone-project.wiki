@@ -4,6 +4,17 @@ This page records the research methodology for the AI Web Hunter project. The pr
 
 *Last updated: 2026-11-15*
 
+> **At a glance:** one AI-built site, one realistic prompt, black-box testing in an isolated lab, every finding scored with CVSS 4.0 and classified with CWE and the OWASP Top 10. The decisions behind this are on [Project Decisions](Project-Decisions).
+
+```mermaid
+flowchart LR
+    S[1. Environment Setup] --> G[2. Generation]
+    G --> A[3. Attack]
+    A --> N[4. Analysis]
+    N --> P[5. Presentation]
+    A -. reset from snapshot<br/>between tests .-> A
+```
+
 ## Frameworks
 
 The methodology is anchored to established references so that the work is consistent and defensible:

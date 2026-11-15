@@ -1,3 +1,5 @@
+> **At a glance:** our revised proposal (Part 1) and Background chapter (Part 2), written from the professor's 9/29 feedback. This is the October draft, kept as it was. For the current lab setup see [Lab Server](Lab-Server).
+
 CJ Batista and Connor Clune. Draft for the professor by **Thu, Oct 1**. Final due **Sun, Oct 4**.
 
 This draft is built from the professor's feedback and our 9/29 decisions. Rewrite anything in your own words. References are numbered [1], [2] as the professor asked; the list is at the end.

@@ -1,4 +1,4 @@
-Our lab server is a **Dell PowerEdge R740** running **Proxmox VE 9.2.2**. It is offline, and we reach it from a MacBook over one Ethernet cable. The Alienware from our first plan is scrapped.
+> **At a glance:** our lab server is a **Dell PowerEdge R740** running **Proxmox VE 9.2.2**. It is offline, and we reach it from a MacBook over one Ethernet cable. The Alienware from our first plan is scrapped.
 
 *Last updated: 11/15/26*
 
@@ -6,7 +6,7 @@ Full details live in the repo:
 * [Lab setup](https://github.com/cjbatista/Capstone-project/blob/main/docs/lab-setup.md) : hardware, Proxmox install, network, how to connect, what we still need to record
 * [Network troubleshooting](https://github.com/cjbatista/Capstone-project/blob/main/docs/network-troubleshooting.md) : how we found and fixed the disabled network ports
 
-### At a glance
+### Setup
 | | |
 |---|---|
 | Server | Dell PowerEdge R740 |
@@ -15,6 +15,19 @@ Full details live in the repo:
 | Network port | NIC 4, bridged as `vmbr0` |
 | MacBook side | USB Ethernet adapter, `192.168.0.100/24`, no router |
 | Internet on the server | None |
+
+```mermaid
+flowchart LR
+    NET((Internet)) -.-|Wi-Fi| MAC["MacBook<br/>USB Ethernet 192.168.0.100/24<br/>no router, forwarding off"]
+    subgraph SRV[Dell PowerEdge R740]
+        NIC["NIC 4, bridge vmbr0<br/>192.168.0.121<br/>Proxmox VE 9.2.2"]
+        IDRAC["iDRAC port<br/>not cabled right now"]:::off
+    end
+    MAC ===|one Ethernet cable| NIC
+    classDef off fill:#f3f4f6,stroke:#9ca3af,stroke-dasharray:4 4,color:#555
+```
+
+Only the MacBook touches the internet, over Wi-Fi. The cable carries nothing but Mac to server traffic.
 
 ### What we did
 1. Got the R740.

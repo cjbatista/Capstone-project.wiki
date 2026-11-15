@@ -1,3 +1,5 @@
+> **At a glance:** everything for the CR3 literature research assignment: what it asks for, the rubric, our recommended 10 sources, an outline, and APA references. Open tasks are on the [To-do List](To‐do-List).
+
 AI Web Hunter, CJ Batista and Connor Clune
 
 ## What the assignment wants
